@@ -23,6 +23,11 @@ No explanation, just the replay trigger: the 3:30 beat switch in
 "Nights", a fogged night-bus window, one earbud out, and a thumb that
 hits replay before the city lights have finished passing.
 
+## The loop
+
+The replay happens mid-scene, before the lights pass — so the track
+restarts inside the same night-bus ride, again and again.
+
 ## License
 
 MIT — see `LICENSE`.

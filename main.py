@@ -8,6 +8,8 @@ import os
 
 # Polish: title plus the exact replay moment — beat switch, fogged window,
 # one earbud out for the driver's radio — no explanation, just the scene.
+# Finisher polish: the thumb hits replay before the lights pass, so the
+# song never really ends — that loop is the whole entry.
 ENTRY = (
     "\"Nights\" by Frank Ocean — the 3:30 beat switch, fogged night-bus "
     "window, one earbud out, my thumb on replay before the lights passed."
